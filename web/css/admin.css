@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.admin-panel {
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+.form-x .label label {
+    display: inline-block;
+    width: 100px;
+    text-align: right;
+    margin-right: 10px;
+}
+
+.form-x .field {
+    display: inline-block;
+    width: calc(100% - 120px);
+}
+
+.form-x .field input,
+.form-x .field select,
+.form-x .field textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.form-x .field input:focus,
+.form-x .field select:focus,
+.form-x .field textarea:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.form-x .field textarea {
+    resize: vertical;
+}
+
+.form-x .tips {
+    color: #999;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.form-x .form-button {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.form-x .form-button .button {
+    margin: 0 10px;
+    padding: 10px 30px;
+    font-size: 16px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table thead th {
+    background-color: #f8f9fa;
+    border-bottom: 2px solid #e9ecef;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #333;
+}
+
+.table tbody td {
+    border-bottom: 1px solid #e9ecef;
+    padding: 12px;
+    text-align: center;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.pagelist {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.pagelist a,
+.pagelist span {
+    display: inline-block;
+    padding: 6px 12px;
+    margin: 0 3px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #333;
+    background: white;
+}
+
+.pagelist a:hover {
+    background-color: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+.pagelist .current {
+    background-color: #3498db;
+    color: white;
+    border-color: #3498db;
+}
+
+.pagelist .disabled {
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+.button-group {
+    display: inline-flex;
+    gap: 5px;
+}
+
+.button-group .button {
+    margin: 0;
+}
+
+.text-gray {
+    color: #999;
+    font-style: italic;
+}
